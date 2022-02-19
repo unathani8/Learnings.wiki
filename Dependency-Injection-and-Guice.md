@@ -54,3 +54,5 @@ WHY DEPENDENCY INJECTION?
 https://www.journaldev.com/2394/java-dependency-injection-design-pattern-example-tutorial
 
 
+Google Guice
+https://www.journaldev.com/2403/google-guice-dependency-injection-example-tutorial
